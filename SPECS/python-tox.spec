@@ -1,4 +1,4 @@
-%bcond bootstrap 1
+%bcond bootstrap 0
 # Many tests are enabled by default, unless bootstrapping
 %bcond tests %{without bootstrap}
 # However, some tests are disabled by default, becasue they require:
