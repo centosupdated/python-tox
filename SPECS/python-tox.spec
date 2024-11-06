@@ -21,7 +21,7 @@
 
 Name:           python-tox
 Version:        4.21.2
-Release:        %autorelease
+Release:        2%{?dist}
 Summary:        Virtualenv-based automation of test activities
 
 License:        MIT
@@ -162,4 +162,5 @@ k="${k-}${k+ and }not test_run_installpkg_targz"
 
 
 %changelog
-%autochangelog
+* Wed Nov 06 2024 Joel Capitao <jcapitao@redhat.com> - 4.21.2-2
+- Disable bootstrap flag
